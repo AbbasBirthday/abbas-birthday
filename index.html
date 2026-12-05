@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday Abbas ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(145deg,#160d2d,#421b50,#17102c);color:white;font-family:Arial,sans-serif;text-align:center;min-height:100vh}
+main{padding:65px 20px;max-width:700px;margin:auto}
+h1{font-size:clamp(42px,10vw,70px);color:#ff9bc9;margin:25px 0}
+h2{color:#ffd5e8}
+p{line-height:2;font-size:17px}
+.card{background:#ffffff12;border:1px solid #ffffff35;border-radius:25px;padding:25px;margin:25px 0;box-shadow:0 12px 35px #0004}
+button{background:linear-gradient(90deg,#ff65a5,#9b70ff);color:white;border:0;padding:15px 25px;border-radius:30px;font-size:16px;font-weight:bold;margin:12px;cursor:pointer}
+.heart{font-size:55px;animation:beat 1s infinite}
+@keyframes beat{50%{transform:scale(1.25)}}
+.cake{font-size:100px;margin:15px}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.photos img{width:100%;height:180px;object-fit:cover;border-radius:15px}
+#surprise{display:none;color:#ffd5e8;font-size:22px}
+footer{padding:30px;color:#ffb4d2}
+</style>
+</head>
+<body>
+<main>
+<div class="heart">❤️</div>
+<p> A SPECIAL DAY FOR SOMEONE SPECIAL </p>
+<h1>Happy Birthday<br>Abbas 🎂</h1>
+<p>كل سنة وإنت طيب يا حبيبي، يا أجمل حاجة في أيامي ❤️</p>
+<button onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">ابدأ المفاجأة ✨</button>
+
+<div class="card" id="memories">
+<h2>ذكرياتنا الحلوة 📸</h2>
+<p>كل لحظة معاك عندها حكاية ومكان خاص في قلبي.</p>
+<div class="photos">
+<div>💗<p>أجمل ذكرياتنا</p></div>
+<div>💜<p>ضحكتك الحلوة</p></div>
+</div>
+<p>وإن شاء الله صور وذكريات كتيرة جاية سوا ❤️</p>
+</div>
+
+<div class="card">
+<h2>رسالة من آلاء ليك 💌</h2>
+<p>يا عباس، كل سنة وإنت طيب يا حبيبي. بتمنى سنتك الجديدة تكون مليانة نجاح وراحة وفرح، وربنا يفتح ليك أبواب الخير ويحقق ليك كل أحلامك.</p>
+<p>أنا فخورة بيك وبكل خطوة بتعملها عشان مستقبلك. بتمنى أكون معاك في كل أعياد ميلادك الجاية، ونصنع ذكريات أجمل وأجمل.</p>
+<p>شكراً لأنك إنت، بتفاصيلك وضحكتك وطموحك. ربنا يديمك في حياتي ويجمعنا على خير.</p>
+<h2>بحبك يا عباس ❤️</h2>
+</div>
+
+<div class="card">
+<h2>يلا اتمنى أمنية! 🎂</h2>
+<div class="cake">🎂</div>
+<button id="blow" onclick="this.innerText='كل سنة وإنت سعيد! 🎉';document.getElementById('flames').innerText='';celebrate()">أطفئ الشموع 🕯️</button>
+<div id="flames">🕯️ 🕯️ 🕯️</div>
+<p>ربنا يحقق كل أمنياتك يا حبيبي.</p>
+</div>
+
+<div class="card">
+<h2>لسه في مفاجأة 🎁</h2>
+<button onclick="document.getElementById('surprise').style.display='block';celebrate()">افتح مفاجأتك ❤️</button>
+<div id="surprise">
+<div class="heart">💖</div>
+<p>أحلى هدية عندي هي وجودك في حياتي.</p>
+<p>Happy Birthday, My Abbas!</p>
+<p>من آلاء بكل الحب ❤️</p>
+</div>
+</div>
+<footer>Made with love by Alaa ❤️</footer>
+</main>
+<script>
+function celebrate(){
+for(let i=0;i<35;i++){
+let x=document.createElement('div');
+x.innerText=['💖','✨','🎉','💕'][Math.floor(Math.random()*4)];
+x.style.cssText='position:fixed;top:-30px;left:'+Math.random()*100+'vw;font-size:25px;pointer-events:none;z-index:9';
+document.body.appendChild(x);
+x.animate([{transform:'translateY(0)'},{transform:'translateY(110vh) rotate(360deg)'}],{duration:1800+Math.random()*1200});
+setTimeout(()=>x.remove(),3200);
+}
+}
+</script>
+</body>
+</html>
